@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --grad-start: #667eea;
+  --grad-mid: #764ba2;
+  --grad-end: #f093fb;
+  --accent: #667eea;
+  --accent-light: #eef2ff;
+  --surface: rgba(255,255,255,0.85);
+  --surface-solid: #ffffff;
+  --border: rgba(102,126,234,0.15);
+  --text-primary: #1e1b4b;
+  --text-secondary: #6b7280;
+  --radius: 20px;
+  --shadow-sm: 0 2px 12px rgba(102,126,234,0.10);
+  --shadow-md: 0 8px 32px rgba(102,126,234,0.18);
+  --shadow-lg: 0 20px 60px rgba(102,126,234,0.22);
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #f0f4ff 0%, #faf5ff 50%, #fdf2f8 100%);
+  min-height: 100vh;
+  color: var(--text-primary);
+}
+
+/* Animated background orbs */
+body::before {
+  content: '';
+  position: fixed;
+  width: 600px; height: 600px;
+  background: radial-gradient(circle, rgba(102,126,234,0.12) 0%, transparent 70%);
+  top: -200px; left: -200px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+body::after {
+  content: '';
+  position: fixed;
+  width: 500px; height: 500px;
+  background: radial-gradient(circle, rgba(240,147,251,0.10) 0%, transparent 70%);
+  bottom: -150px; right: -100px;
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root { position: relative; z-index: 1; }
